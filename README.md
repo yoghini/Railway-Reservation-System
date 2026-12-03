@@ -1,7 +1,7 @@
 # Railway-Reservation-System
 
-# Reg No:
-# Name:
+# Reg No:26018606
+# Name:Yoghini N
 # Date:
 
 
@@ -38,6 +38,7 @@ Defining and organizing functional requirements in a system
 Specifying the context and requirements of a system
 
 → Modeling the basic flow of events in a sina use case.
+<img width="1241" height="957" alt="image" src="https://github.com/user-attachments/assets/38109e1a-fc6c-4b9e-9c20-2200a7bd470c" />
 
 
 
@@ -58,6 +59,7 @@ Better understand the general overview of the schematics of an application.
 Visually express any specific needs of a system and disseminate that information throughout the business.
 
 Create detailed charts that…
+<img width="1243" height="951" alt="image" src="https://github.com/user-attachments/assets/2e410a7b-4828-4dc8-9f8d-19a095fc407f" />
 
 
 
@@ -67,6 +69,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
+<img width="1232" height="958" alt="image" src="https://github.com/user-attachments/assets/36c5ca14-0ef9-4ee5-b2ff-6c3060b8f4d9" />
 
 
 
@@ -78,6 +81,7 @@ organization of the layered architecture within any UML classifier, such as a so
 
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
+<img width="1240" height="960" alt="image" src="https://github.com/user-attachments/assets/6af1936a-a305-42a2-8235-1dc7de0466fc" />
 
 
 
@@ -97,6 +101,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
+<img width="1228" height="948" alt="image" src="https://github.com/user-attachments/assets/1ad61b7e-1914-481c-b7cd-2463aa6cdae5" />
 
 
 
@@ -118,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1020" height="857" alt="image" src="https://github.com/user-attachments/assets/9ec9b736-de98-4c2d-8e89-2ec8be3de016" />
 
 
 
